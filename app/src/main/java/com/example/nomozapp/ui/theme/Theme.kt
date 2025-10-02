@@ -13,30 +13,52 @@ import androidx.compose.ui.graphics.Color
 
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Color(0xFF1E3A5F),   // Midnight Blue
-    secondary = Color(0xFF4CAF50), // Islamic Green
+    primary = Color(0xFF264775).copy(alpha = 0.8f),   // Midnight Blue
+    secondary = Color(0xFF327035).copy(alpha = 0.2f), // Islamic Green
     tertiary = Color(0xFFFBC02D),  // Golden Amber
-    background = Color(0xFF121212),
-    surface = Color(0xFF1E1E1E),
+    background = Color(0xFF545454),
+    surface = Color(0xFF1C1521),
+    surfaceVariant = Color(0xFF3B3F4A), // 🔥 Cardlar uchun yanada ochroq kulrang
     onPrimary = Color.White,
     onSecondary = Color.Black,
     onTertiary = Color.Black,
     onBackground = Color.White,
-    onSurface = Color.White
+    onSurface = Color.White,
+    surfaceDim = Color(0xFF274979),
+    surfaceBright = Color(0xFF3E4824),
+    surfaceContainerLow = Color.Black,
+
+    primaryContainer = DarkBlueNight.copy(0.9f),
+    secondaryContainer = SkyBlueNight.copy(0.85f),
+    tertiaryContainer = TealGreenNight.copy(0.85f),
+    surfaceContainer = DeepGreenNight.copy(0.9f)
+
+
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Color(0xFF1976D2),   // Sky Blue
-    secondary = Color(0xFF4CAF50), // Islamic Green
+    primary = Color(0xFF22717C),   // Sky Blue
+    secondary = Color(0xFF066532).copy(alpha = 0.7f), // Islamic Green
     tertiary = Color(0xFFFFC107),  // Golden Yellow
-    background = Color(0xFFFDFDFD),
-    surface = Color(0xFFFFFFFF),
+    background = Color(0xFFE7E7E7),
+    surface = Color(0xFF1F1F1F),
+    surfaceVariant = Color(0xFFBDBDBD), // 🔥 Cardlar uchun oq
     onPrimary = Color.White,
     onSecondary = Color.White,
     onTertiary = Color.Black,
     onBackground = Color.Black,
-    onSurface = Color.Black
+    onSurface = Color.Black,
+    surfaceDim = Color(0xFF274979),
+    surfaceBright = Color(0xFF3E4824),
+    surfaceContainerLow = Color(0xFF689BBE),
+
+    primaryContainer = DarkBlue,
+    secondaryContainer = SkyBlue,
+    tertiaryContainer = TealGreen,
+    surfaceContainer = DeepGreen
+
 )
+
 
 
 @Composable
